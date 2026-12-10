@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/shell.css">
 <link rel="stylesheet" href="assets/m.css">
+<link rel="stylesheet" href="assets/m-web.css">
 </head>
 <body>
 <header class="sh">
@@ -24,9 +25,16 @@
 </header>
 
 <div class="tb" role="toolbar" aria-label="보기 설정">
+  <div class="tb-g"><span class="tb-l">유형</span>
+    <div class="seg">
+      <button data-set="ui:app" title="Mobile App — 앱 스타일 (하단 탭 · 인박스 · 카드 목록)">App</button>
+      <button data-set="ui:web" title="Mobile Web — DevPack Mobile 템플릿 구조 (← · ≡ · 공통 버튼 · 조회 조건 · Grid)">Web</button>
+    </div>
+  </div>
   <div class="tb-g"><span class="tb-l">시안</span>
     <div class="seg">
       <button data-set="k:a" title="기존 승인 디자인 · 기본값 (단축키 1)"><b>A</b>White Green</button>
+      <button data-set="k:g" title="A 의 상단 변형 — 헤더만 그린"><b>A</b>Green Top</button>
       <button data-set="k:b" title="비교 제안 후보 (단축키 2)"><b>B</b>Industrial Premium</button>
       <button data-set="k:c" title="비교 제안 후보 (단축키 3)"><b>C</b>Smart Manufacturing</button>
     </div>
@@ -41,11 +49,7 @@
       <button data-go="unfitN">부적합 등록</button>
     </div>
   </div>
-  <div class="tb-g"><span class="tb-l">보기</span>
-    <div class="seg">
-      <button data-set="m:one">한 화면</button>
-      <button data-set="m:abc">A·B·C 나란히</button>
-    </div>
+  <div class="tb-g"><span class="tb-l">화면 너비</span>
     <div class="seg">
       <button data-set="w:360">360</button>
       <button data-set="w:390">390</button>
@@ -66,6 +70,8 @@
 <script src="assets/brand.js"></script>
 <script src="assets/art.js"></script>
 <script src="assets/data.js"></script>
+<script src="assets/m-devpack.js"></script>
+<script src="assets/m-web.js"></script>
 <script src="assets/m.js"></script>
 </body>
 </html>
