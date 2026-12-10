@@ -10,8 +10,8 @@
         <button type="button" class="nx btn" style="${pos(G.btnLogin)}">LOGIN</button>
         <div class="nx cbo" style="${pos(G.cboSystem)}" tabindex="0" role="combobox" aria-expanded="false"><span class="v">본사 업무</span><i class="dd"></i>
           <ul role="listbox">${SYS.map(s=>`<li role="option"${s==="본사 업무"?' class="on" aria-selected="true"':""}>${s}</li>`).join("")}</ul></div>
-        <div class="nx logo sta01" style="${pos(G.sta01)}" data-fb="기존 로고">${l1}</div>
-        <div class="nx logo sta02" style="${pos(G.sta02)}" data-fb="기존 로고">${l2}</div>
+        <div class="nx logo sta01" style="${pos(G.sta01)}">${l1}</div>
+        <div class="nx logo sta02" style="${pos(G.sta02)}">${l2}</div>
       </div>
       <div class="spec">
         <div class="bx div" style="left:${dl}px;top:${dt}px;width:${DIV.w}px;height:${DIV.h}px"><span>divLogin 1360×652 · 실행 시 가운데 (${dl}, ${dt})</span></div>
